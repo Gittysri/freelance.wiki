@@ -1,6 +1,6 @@
-# **Helm and Istio**
+**Helm and Istio**
 
-**## Helm:**
+**Helm**
 
   The tool which helps to Build, Manage, Update the software by bundling them to Packaged Structure, Package manager to deploy application to Kubernetes
 
